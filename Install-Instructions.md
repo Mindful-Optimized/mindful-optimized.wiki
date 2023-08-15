@@ -4,6 +4,12 @@ Here are the instructions to install Mindful Optimized on various launchers.
 
 ## Supported
 
+### [Modrinth app](https://modrinth.com/app) (Recommended)
+1. Click on the Search icon on the top left
+2. Type Mindful into "Search modpacks"
+3. Select The green Install button under "Mindful Optimized"
+5. The modpack will now install.
+
 ### [Prism Launcher](https://prismlauncher.org/)
 
 1. Click `Add Instance`
@@ -49,11 +55,6 @@ For macOS or Linux [you need Java](https://adoptium.net/) to run the Fabric Inst
 8.  If you now see "Mindful Optimized vx.x.x" in the right bottom corner, you're done!
 
 ## Not supported
-
-### Modrinth app
-
-Mindful Optimized is [available on Modrinth](https://modrinth.com/modpack/Mindful-optimized), but Modrinth's own official launcher is currently in early alpha. When it gets released, it will be supported.
-For now, see [Prism Launcher](#prism-launcher) for a different launcher that also downloads from Modrinth.
 
 ### PolyMC
 
