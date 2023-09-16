@@ -55,3 +55,5 @@ Allocating too much memory can break or just slow Minecraft down, even if you ha
 ![](https://cdn.discordapp.com/attachments/938321833487376394/1152721995956490290/image.png)
 
 4. Under **JVM arguments** look for `-Xmx1G` (could also be `-Xmx2G`) and set the number to the desired amount (`-Xmx4G` should be enough)
+
+![](https://cdn.discordapp.com/attachments/938321833487376394/1152723423345266759/image.png)
