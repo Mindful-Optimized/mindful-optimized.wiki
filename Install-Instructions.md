@@ -28,18 +28,18 @@ You need [Java 17 or higher](https://prismlauncher.org/wiki/getting-started/inst
 
 For macOS or Linux [you need Java](https://adoptium.net/) to run the Fabric Installer.
 
-1. Download and install [Fabric Loader](https://fabricmc.net/use/) **version 0.14.21**
+1. Download and install [Fabric Loader](https://fabricmc.net/use/)
    * Remember that the _installer version_ doesn't matter, what matters is the _loader version_ that appears when you run the installer.
 2. Open Minecraft Launcher, click `Installations`, then click 📂 on the Fabric installation
 3. Go to [Releases]([Title](https://github.com/Mindful-Optimized/mindful-optimized/releases)) on Github
 4. Click the topmost version, scroll down to "Assets" section
-5. Click on Mindful.Optimized.FABRIC.-x.xx.x-vx.x.x.zip
+5. Click on `Mindful-Optimized-x.x.x.zip`
    * If you see less than 10 mods in the zip, you downloaded the wrong version.  
    
 6. Open the zip file, Copy **all folders** from zip's _minecraft_ folder to your _.minecraft_ folder; if asked - replace the files
-    * Your vanilla options like selected resource packs, language, keybinds will be reset but you can reapply them later.
+    * Your vanilla options like selected resource packs, language, and keybinds will be reset but you can reapply them later.
 7.  Launch the installed Fabric profile
-8.  If you now see "Mindful Optimized vx.x.x" in the right bottom corner, you're done!
+8.  If you now see "Mindful Optimized" in the left bottom corner, you're done!
 
 ## Not supported
 
