@@ -4,13 +4,14 @@ Here are the instructions to install Mindful Optimized on various launchers.
 
 ## Supported
 
-### [Modrinth app](https://modrinth.com/app) (Recommended)
+### [Modrinth app](https://modrinth.com/app)
 1. Click on the Search icon on the top left
 2. Type Mindful into "Search modpacks"
-3. Select The green Install button under "Mindful Optimized"
+3. Select The green `⤓ Install` button under "Mindful Optimized"
 5. The modpack will now install.
 
 ### [Prism Launcher](https://prismlauncher.org/)
+You need [Java 17 or higher](https://prismlauncher.org/wiki/getting-started/installing-java/) to play the game.
 
 1. Click `Add Instance`
 2. Select `Modrinth` tab from the left
@@ -19,21 +20,7 @@ Here are the instructions to install Mindful Optimized on various launchers.
 5. The modpack will now install.
 6. Once installed, double-click the icon to play.
 
-### [CurseForge Launcher](https://download.curseforge.com/#download-options)
-
-1. Go to [the listing page](https://www.curseforge.com/minecraft/modpacks/Mindful-optimized/) on CurseForge
-2. Click `Install`
-3. Accept the prompt (if asked), the download should start in the launcher
-4. To run the modpack, hover on the modpack icon and click `Play`
-5. Once the Minecraft Launcher has opened, click `Play` again
-
-Or with the launcher already open:
-
-1. Select _Minecraft_ from the grid or sidebar
-2. Search "Mindful Optimized"
-3. Click `Install`
-4. To run the modpack, hover on the modpack icon and click `Play`
-5. Once the Minecraft Launcher has opened, click `Play` again
+### [CurseForge Launcher](https://download.curseforge.com/#download-options) (**No longer Supported**)
 
 </details>
 
