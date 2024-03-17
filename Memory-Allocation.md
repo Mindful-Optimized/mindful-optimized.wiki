@@ -9,51 +9,39 @@ Allocating too much memory can break or just slow Minecraft down, even if you ha
 # Modrinth Launcher
 1. From the Modrinth Launcher, select the **Settings button** on the bottom left.
 
-![Modrinth Settings Button](https://cdn.discordapp.com/attachments/938321833487376394/1152711889973952623/Modrinth_Settings.png)
+![Modrinth_Settings_Button](https://github.com/Mindful-Optimized/mindful-optimized/assets/30170747/10febfd4-9a48-40bc-9e42-84929d32f03a)
 
 2. Scroll down til you see **Java memory**, drag the slider, or input the desired amount.
 
-![](https://cdn.discordapp.com/attachments/938321833487376394/1152712715555586108/Modrinth_Java_Memory.png)
+![Modrinth_Java_Memory](https://github.com/Mindful-Optimized/mindful-optimized/assets/30170747/f62bd9db-e16a-48a6-8217-b5e5c3e61127)
 
-# CurseForge Launcher
-1. From the CurseForge Launcher, select the Settings button at the bottom left.
 
-![](https://cdn.discordapp.com/attachments/938321833487376394/1152714157741842593/image.png)
-
-2. Select Minecraft under the **Game Specific** category on the left pane.
-
-![](https://cdn.discordapp.com/attachments/938321833487376394/1152714213815505057/image.png)
-
-3. Scroll down until you find **Java Settings**. Under **Allocated Memory**, adjust to slider to your preferred RAM amount.
-
-![](https://cdn.discordapp.com/attachments/938321833487376394/1152714318777946122/image.png)
-
-# Prism Launcher/MultiMC
+# Prism Launcher
 1. From the Prism Launcher, select the Settings button at the top.
 
-![](https://cdn.discordapp.com/attachments/938321833487376394/1152715098020921497/image.png)
+![prism_settings](https://github.com/Mindful-Optimized/mindful-optimized/assets/30170747/52185c7e-5993-476d-8683-9719ac739de8)
 
 2. Select **Java** on the left pane.
 
-![](https://cdn.discordapp.com/attachments/938321833487376394/1152715209803321364/image.png)
+![prism_java](https://github.com/Mindful-Optimized/mindful-optimized/assets/30170747/9e778ee6-4372-4350-ac46-ae2557d3573e)
 
 3. Next to **Maximum memory allocation:**, adjust input the desired amount.
 
-![](https://cdn.discordapp.com/attachments/938321833487376394/1152715480096854177/image.png)
+![prism_memory](https://github.com/Mindful-Optimized/mindful-optimized/assets/30170747/fb184f98-f0e8-46c2-a74f-e18942c9fdf2)
 
 # Minecraft Launcher
 1. From the Minecraft Launcher, select the **Installations button** on the top.
 
-![Installations Button](https://cdn.discordapp.com/attachments/938321833487376394/1152720478742511656/image.png)
+![Minecraft_Launcher_Installations_Button](https://github.com/Mindful-Optimized/mindful-optimized/assets/30170747/5d44bc54-2289-49e3-a930-52659784ce5d)
 
 2. Select the profile you’d like to edit.
 
-![](https://cdn.discordapp.com/attachments/938321833487376394/1152721759662002237/image.png)
+![MO_Pack_Minecraft_Launcher](https://github.com/Mindful-Optimized/mindful-optimized/assets/30170747/267cdff5-1de0-4875-8a5a-9b55b049ac61)
 
 3. Select **More Options** dropdown.
 
-![](https://cdn.discordapp.com/attachments/938321833487376394/1152721995956490290/image.png)
+![Minecraft_Launcher_More_Options](https://github.com/Mindful-Optimized/mindful-optimized/assets/30170747/05b165a0-c122-4889-903e-eab4a1a44643)
 
 4. Under **JVM arguments** look for `-Xmx1G` (could also be `-Xmx2G`) and set the number to the desired amount (`-Xmx4G` should be enough)
 
-![](https://cdn.discordapp.com/attachments/938321833487376394/1152723423345266759/image.png)
+![Minecraft_Launcher_JVM_Arguments](https://github.com/Mindful-Optimized/mindful-optimized/assets/30170747/c663b72f-3d65-410b-b9aa-56ad85fac734)
